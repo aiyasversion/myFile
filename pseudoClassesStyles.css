@@ -1,0 +1,56 @@
+input {
+  padding: 10px;
+  border: 3px solid gray;
+  border-radius: 6px;
+}
+/* Меняем цвет границы, когда поле ввода в фокусе */
+input:focus {
+  border-color: blueviolet;
+}
+button {
+  padding: 8px 15px;
+  background-color: aliceblue;
+  color: burlywood;
+}
+/* Меняем цвет фона при наведении на кнопку */
+button:hover {
+  background-color: palevioletred;
+}
+/* Стили для первого элемента списка */
+.list-item:first-child {
+   font-weight: bold;
+ }
+/* Стили для последнего элемента списка */
+  .list-item:last-child {
+   color: #00ddff;
+ }
+/* Применение разных псевдоклассов */
+.content-block{
+ border: 2px  solid red;
+ padding: 13px;
+ margin: 20px;
+ border-radius: 7px;
+}
+.content-block p:nth-child(odd) {
+background-color: chartreuse;
+}
+a {
+  color: rgba(35, 16, 243, 0.733)
+}
+/* Изменение цвета ссылки при наведении */
+a:hover {
+  color:darkorange
+}
+div {
+  border: 2px solid black;
+  padding: 8px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.party-group .party:first-child:hover {
+  background-color: pink;
+}
+.party-group .party:last-child:focus {
+  background-color: lightgreen;
+}
