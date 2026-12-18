@@ -1,0 +1,96 @@
+.block {
+  display: block;
+  background-color: blue;
+  padding: 10px;
+  margin: 15px;
+}
+.inline {
+  display: inline;
+  background-color: yellow;
+  border: 5px solid black;
+}
+.flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 15px;
+  flex-wrap: wrap-reverse;
+  flex-direction: row;
+}
+.item{
+  background-color: lightgreen;
+  border: 5px  solid red;
+}
+.grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  background-color: aquamarine;
+}
+.item1{
+  align-items: flex-start;
+  background-color: blueviolet;
+  border: 5px solid yellowgreen;
+}
+.flexflow{
+  display:flex;
+  flex-flow: raw wrap-reverse;
+  align-content: space-between;
+}
+.item2{
+  background-color: burlywood;
+}
+.item3{
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 150px;
+}
+.item4{
+  flex-grow: 0.2;
+  flex-shrink: 0.3;
+  flex-basis: 80px;
+}
+.item5{
+  flex-grow: 0.5;
+  flex-shrink: 0.7;
+  flex-basis: 50px;
+}
+.item6{
+  flex:0.1 0.4 300px;
+}
+
+.flexbox{
+  display: flex;
+}
+.item7{
+  flex:0 0 50%;
+  border: 3px solid black;
+}
+.item8{
+  flex:1 0 0;
+}
+.item9{
+  flex:0 0 100px;
+}
+
+.links{
+  display: flex;
+  height: 50px;
+  background-color: darkseagreen;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+.links a{
+padding: 5px 10px;
+flex-shrink: 1;
+}
+
+.gallery{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.card{
+  flex: 0 0 300px;
+}
